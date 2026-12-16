@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224324-507C-ErdosStrausPrimeFactorCoverageLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1b77f2c5a0ae9b626719ce517383b4a3c0f2b3666fd091347e0e8730e971c1c2",
+      "source": {
+        "revision": "f39bd67dce731240008eaa69f516673397d8bb99",
+        "path": "README.md",
+        "sha256": "5f836394fd74af00cdf73a6467b55772c85e228304ef48f0e4f3d87ee64717fc",
+        "authors": [
+          "Paul Erdős",
+          "Ernst G. Straus"
+        ],
+        "locator": "Printed p. 138 (PDF p. 3), definition immediately before equation (10), and printed p. 140 (PDF p. 5), the Erdős–Straus conjecture in equation (18).",
+        "prior_credit": "Erdős credited Ernst G. Straus as joint proposer. Liam Price reported a disproof using GPT-5.5 Pro. Nat Sothanaphan presented Price’s prime-path construction, using the prime-index property that Carl Pomerance proved in 1979. The construction gives arbitrarily large inputs with a gap at most minus one."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the Erdős–Straus limit conjecture true? As the integer $n$ tends to infinity, does\n$$\n2\\pi(\\sqrt n)-f(\\pi(n)+1,n)\\longrightarrow +\\infty?\n$$\nIn other words, for every integer $B$, is the gap greater than $B$ for all sufficiently large $n$?",
+          "title": "The Erdős–Straus limit for prime factor coverage",
+          "value": "The target fixes the signed gap and the original divergence question at the smallest admissible set size. It quantifies the exact number of primes uniformly across the sets, while allowing the primes themselves to depend on the set."
+        },
+        "zh": {
+          "statement": "埃尔德什–施特劳斯极限猜想是否成立？当整数 $n$ 趋于无穷时，是否有\n$$\n2\\pi(\\sqrt n)-f(\\pi(n)+1,n)\\longrightarrow +\\infty?\n$$\n也就是说，给定任意整数 $B$，是否对所有充分大的 $n$，这个差值都大于 $B$？",
+          "title": "素因子覆盖的埃尔德什–施特劳斯极限",
+          "value": "目标固定了最小可行集合大小处的有符号差值和原猜想所问的发散方向。素数个数对所有集合统一，所选素数可以随集合变化。"
+        }
+      }
+    }
+  }
 }
